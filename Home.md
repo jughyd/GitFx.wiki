@@ -15,6 +15,8 @@ Setting up your repository
 ---
 Fork the [GitFx](https://github.com/jughyd/GitFx) repository and clone it. GitFx uses the maven build system and should be fairly easy to setup with NetBeans IDE, IntelliJ IDEA CE 14 or Eclipse. You can additionally install [Scene builder](http://www.oracle.com/technetwork/java/javase/downloads/sb2download-2177776.html) to edit JavaFX fxml files. However if you are working on Java part alone its not a hard prerequisite. 
 
+Here's how you can setup with [IntelliJ Idea](https://github.com/jughyd/GitFx/wiki/Intellij-Setup-GitFx)
+
 
 
 
