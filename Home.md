@@ -17,7 +17,7 @@ Fork the [GitFx](https://github.com/jughyd/GitFx) repository and clone it. GitFx
 
 Here's how you can setup with [IntelliJ Idea](https://github.com/jughyd/GitFx/wiki/Intellij-Setup-GitFx)
 
-
+Here's how you can setup with [NetBeans IDE](https://github.com/jughyd/GitFx/wiki/NetBeans-Setup-GitFx)
 
 
   
